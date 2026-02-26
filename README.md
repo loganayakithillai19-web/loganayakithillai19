@@ -57,8 +57,3 @@ Worked with HTML, CSS, and JavaScript
 
 Built responsive web components
 
-📫 Contact
-
-Name: Loganayaki T
-Company: Optimus TechnoCrats (India) Pvt Ltd
-Phone: +91 94435 32573
